@@ -16,13 +16,16 @@
     "src"
   ],
   "scripts": {
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@opencode/plugin": "2.3.0"
+    "@opencode/plugin": "latest"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
+    "prettier": "^3.10.1",
     "typescript": "^5.7.0"
   }
 }

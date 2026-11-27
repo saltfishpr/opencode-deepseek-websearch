@@ -34,13 +34,13 @@ pnpm run typecheck
 
 ## 配置
 
-| 选项 | 默认值 | 说明 |
-| --- | --- | --- |
-| `apiKey` | — | 直接指定 API Key |
-| `baseURL` | `https://api.deepseek.com` | 也可用 `DEEPSEEK_BASE_URL`；末尾斜杠会被去掉 |
-| `count` | `10` | 限制在 1～50 |
-| `needContent` | `false` | 传给 `need_content`；开启后正文可能很长 |
-| `localization` | — | 传给 `localization` |
+| 选项           | 默认值                     | 说明                                         |
+| -------------- | -------------------------- | -------------------------------------------- |
+| `apiKey`       | —                          | 直接指定 API Key                             |
+| `baseURL`      | `https://api.deepseek.com` | 也可用 `DEEPSEEK_BASE_URL`；末尾斜杠会被去掉 |
+| `count`        | `10`                       | 限制在 1～50                                 |
+| `needContent`  | `false`                    | 传给 `need_content`；开启后正文可能很长      |
+| `localization` | —                          | 传给 `localization`                          |
 
 ## 结果映射
 
